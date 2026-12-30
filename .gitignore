@@ -1,0 +1,16 @@
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.csv
+*.xlsx
+*.log
+node_modules/
+
+.env
+.env.local
+.venv/
+__pycache__/
+*.joblib
+node_modules/
